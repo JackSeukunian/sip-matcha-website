@@ -7,21 +7,41 @@
   <meta name="description" content="Small batch matcha sourced from Japan. Visit SIP Matcha Café in Oldsmar, Florida.">
   <link rel="stylesheet" href="style.css">
 
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SSN05K3PQ7"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-SSN05K3PQ7');
-  </script>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <style>
+    [hidden]{display:none!important}
+    .sip-skip{position:fixed;top:0;left:1rem;transform:translateY(-150%);z-index:10000;background:#fff;color:#183727;padding:.8rem 1rem;border:2px solid #183727}
+    .sip-skip:focus{transform:none}
+    :focus-visible{outline:3px solid #2c6b45;outline-offset:4px}
+    #main-content, #privacy, #terms, #accessibility {scroll-margin-top:90px}
+    .sip-policy{max-width:900px;margin:auto;padding:3rem 1.5rem;text-align:left;color:#25352b;background:#fff;line-height:1.65;overflow-wrap:anywhere}
+    .sip-policy h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 1rem;color:#203b2b}
+    .sip-policy h3{font-size:1.15rem;margin:1.25rem 0 .45rem}
+    .sip-policy p,.sip-policy ul{margin:0 0 .8rem}.sip-policy a,.sip-notice a{text-decoration:underline;text-underline-offset:.15em}
+    .sip-notice{max-width:860px;margin:1.25rem auto;line-height:1.5;text-align:left;font-size:.95rem}
+    #eventForm .sip-field{display:flex;flex-direction:column;gap:.35rem;text-align:left;width:100%;color:#25352b;font-weight:600}
+    #eventForm .sip-field input,#eventForm .sip-field textarea{width:100%;font-weight:400}
+    #event-status{min-height:1.5em;text-align:left;font-weight:600}
+    .sip-legal-links{display:flex;justify-content:center;flex-wrap:wrap;gap:1rem;padding:1rem 0 0}
+    .sip-legal-links a,.sip-legal-links button{color:inherit;text-decoration:underline;font-size:.95rem}
+    .sip-legal-links button{background:none;border:0;cursor:pointer;padding:0}
+    .sip-cookie{position:fixed;bottom:1rem;left:1rem;right:1rem;z-index:1000;max-width:650px;padding:1.2rem;border-radius:14px;border:1px solid #9ba99b;background:#fff;color:#213a2a;box-shadow:0 8px 36px #0003;text-align:left}
+    .sip-cookie h2{font-size:1.35rem;margin:0 0 .4rem;color:#213a2a}.sip-cookie p{font-size:1rem;line-height:1.45;margin:.4rem 0}
+    .sip-cookie-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.8rem}
+    .sip-cookie-actions button{flex:1;min-width:130px;min-height:44px;cursor:pointer;border:1px solid #244a34;background:#244a34;color:#fff;padding:.65rem .9rem;border-radius:6px;font-size:1rem;font-weight:600}
+    .sip-cookie-actions button:disabled{opacity:.55;cursor:not-allowed}
+    .sip-cookie a{color:#244a34;text-decoration:underline}.sip-map-link{margin:1.5rem auto;text-align:center}
+    @media(max-width:480px){.sip-cookie{bottom:.5rem;left:.5rem;right:.5rem;padding:.9rem}.sip-legal-links{gap:.75rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation:none!important;transition:none!important}}
+  </style>
 </head>
 
 <body>
+  <a class="sip-skip" href="#main-content">Skip to main content</a>
   <header class="nav">
     <div class="logo">SIP</div>
-    <button class="menu-toggle" aria-label="Open menu">☰</button>
-    <nav class="nav-links">
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+    <nav class="nav-links" id="site-nav" aria-label="Main navigation">
       <a href="#home">Home</a>
       <a href="#menu">Menu</a>
       <a href="#about">About</a>
@@ -31,6 +51,7 @@
     </nav>
   </header>
 
+  <main id="main-content" tabindex="-1">
   <section id="home" class="hero">
     <img src="images/sip-hero.png" alt="SIP Matcha" class="hero-image">
     <div class="hero-overlay"></div>
@@ -48,17 +69,17 @@
     <h2>Made to <em>sip slowly.</em></h2>
     <div class="cards">
       <div class="card">
-        <img src="https://i.ibb.co/TqNNKq4h/Sip-Banana-Pudding-Matcha.jpg" alt="Banana Pudding Matcha">
+        <img referrerpolicy="no-referrer" loading="lazy" src="https://i.ibb.co/TqNNKq4h/Sip-Banana-Pudding-Matcha.jpg" alt="Banana Pudding Matcha">
         <h3>Banana Pudding Matcha</h3>
         <p>Ceremonial-style Japanese matcha, milk, banana purée, and banana pudding cold foam, topped with vanilla wafer.</p>
       </div>
       <div class="card">
-        <img src="https://i.ibb.co/21rBmWCw/Sip-Strawberry-Matcha.jpg" alt="Strawberry Matcha">
+        <img referrerpolicy="no-referrer" loading="lazy" src="https://i.ibb.co/21rBmWCw/Sip-Strawberry-Matcha.jpg" alt="Strawberry Matcha">
         <h3>Strawberry Matcha</h3>
         <p>Ceremonial-style Japanese matcha, milk, and strawberry purée.</p>
       </div>
       <div class="card">
-        <img src="https://i.ibb.co/KxbBs0mQ/Sip-Ube-Cloud.jpg" alt="Ube Cloud Matcha">
+        <img referrerpolicy="no-referrer" loading="lazy" src="https://i.ibb.co/KxbBs0mQ/Sip-Ube-Cloud.jpg" alt="Ube Cloud Matcha">
         <h3>Ube Cloud Matcha</h3>
         <p>Ceremonial-style Japanese matcha, ube syrup, and milk.</p>
       </div>
@@ -121,8 +142,9 @@
     </div>
   </section>
 
+  <p class="sip-notice" style="padding:0 1.5rem">Menu items and availability may change. If you have a food allergy or dietary restriction, please speak with café staff before ordering. We cannot guarantee the absence of cross-contact with allergens.</p>
   <section id="about" class="split">
-    <div><img src="https://i.ibb.co/fYKjgxzK/Chat-GPT-Image-Jun-25-2026-03-32-19-PM.png" alt="Inside SIP Matcha Café"></div>
+    <div><img referrerpolicy="no-referrer" loading="lazy" src="https://i.ibb.co/fYKjgxzK/Chat-GPT-Image-Jun-25-2026-03-32-19-PM.png" alt="Illustrative café interior"></div>
     <div class="split-text">
       <p class="eyebrow">About SIP</p>
       <h2>A matcha café created <em>with intention.</em></h2>
@@ -142,15 +164,18 @@
       <div><h3>Corporate Activations</h3><p>A beautiful café-style experience brought directly to your guests.</p></div>
     </div>
 
-    <form id="eventForm" name="event-inquiry" netlify netlify-honeypot="bot-field">
+    <form id="eventForm" name="event-inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="event-inquiry">
-      <p class="hidden"><label>Don't fill this out: <input name="bot-field"></label></p>
-      <input type="text" name="name" placeholder="Name" required>
-      <input type="email" name="email" placeholder="Email" required>
-      <input type="text" name="event-type" placeholder="Event Type" required>
-      <textarea name="message" placeholder="Tell us about your event" required></textarea>
-      <button type="submit">Submit Inquiry</button>
+      <p hidden><label>Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <label class="sip-field">Name <input type="text" name="name" autocomplete="name" maxlength="120" required></label>
+      <label class="sip-field">Email <input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+      <label class="sip-field">Event type <input type="text" name="event-type" maxlength="120" required></label>
+      <label class="sip-field">Tell us about your event <textarea name="message" maxlength="2000" required></textarea></label>
+      <p class="sip-notice" id="form-privacy">We use your contact and event details to respond to your inquiry. Please do not include payment details, medical information or other sensitive information. See our <a href="#privacy">Privacy Policy</a>.</p>
+      <button type="submit" aria-describedby="form-privacy">Submit Inquiry</button>
+      <p id="event-status" role="status" aria-live="polite"></p>
     </form>
+    <p class="sip-notice">You can also <a href="https://www.instagram.com/sipmatchacafe/" rel="noopener noreferrer">contact SIP on Instagram</a>.</p>
   </section>
 
   <section id="visit" class="visit">
@@ -158,34 +183,38 @@
     <h2>Come <em>take a sip.</em></h2>
     <p>470 Douglas Rd E, Oldsmar, FL 34677</p>
     <p>Parking available in front of the café.</p>
-    <div class="map">
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3523.4!2d-82.6650!3d28.0450!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88c2f4b8b8b8b8b8%3A0x0!2s470+Douglas+Rd+E%2C+Oldsmar%2C+FL+34677!5e0!3m2!1sen!2sus!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-    </div>
+    <div class="sip-map-link"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=470+Douglas+Rd+E+Oldsmar+FL+34677" target="_blank" rel="noopener noreferrer">Get directions on Google Maps (opens in a new tab)</a></div>
   </section>
 
   <section id="reviews" class="section reviews">
     <p class="eyebrow">Reviews</p>
-    <h2>What people <em>are saying.</em></h2>
-    <div class="review-cards">
-      <div class="review-card">
-        <div class="stars">★★★★★</div>
-        <p>"Hands down the best matcha in Tampa Bay. The Banana Pudding Matcha is unreal."</p>
-        <div class="reviewer">— Jordan M.</div>
-      </div>
-      <div class="review-card">
-        <div class="stars">★★★★★</div>
-        <p>"Beautiful space, friendly staff, and the drinks are as good as they look on Instagram."</p>
-        <div class="reviewer">— Alexis R.</div>
-      </div>
-      <div class="review-card">
-        <div class="stars">★★★★★</div>
-        <p>"Booked SIP for a brand pop-up and our guests are still talking about it. So professional."</p>
-        <div class="reviewer">— Taylor B.</div>
-      </div>
-    </div>
+    <h2>Share your <em>experience.</em></h2>
+    <p class="sip-notice" style="text-align:center">Tell us about your own experience at SIP on Google.</p>
     <a href="https://search.google.com/local/writereview?placeid=ChIJcbcbghLtwogR5w2FF8lqlq0" target="_blank" rel="noopener noreferrer" class="btn">Leave Us a Review</a>
   </section>
 
+  <section class="sip-policy" id="privacy" aria-labelledby="privacy-heading">
+    <h2 id="privacy-heading">Privacy Policy</h2><p>Last updated: December 22, 2026.</p>
+    <p>SIP Matcha Café operates this informational website at sipmatchacafe.com. This notice explains the website's data practices.</p>
+    <h3>Information we collect and why</h3><p>When you submit an event inquiry, we receive your name, email address, event type and any details you choose to provide. We use this information to respond to your inquiry and coordinate requested services. Do not submit sensitive information through the form.</p>
+    <p>Our website host and service providers may receive technical information such as IP address, browser type, device details and request logs to deliver, maintain and secure the website. Some photos are hosted by ImgBB; loading them may share connection information with that provider.</p>
+    <h3>Cookies and optional analytics</h3><p>We store your privacy preference in your browser. Google Analytics is optional and is loaded only if you select Accept analytics. If enabled, Google may use cookies and collect information about visits, device or browser characteristics and approximate location to help us understand website use. We configure the website not to request advertising personalization or advertising storage. You may decline analytics or change your choice at any time using Cookie settings in the footer. Learn more about <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">how Google uses information from sites that use its services</a>.</p>
+    <h3>Service providers and external links</h3><p>Website hosting and form-processing services help deliver this website and process inquiries. Our site links to Google Maps, Google reviews, Instagram and TikTok. If you follow an external link, that service's own privacy policy applies. We may also disclose information if required by law or to protect legal rights and safety.</p>
+    <h3>Retention and security</h3><p>We aim to retain inquiry information only for as long as reasonably needed to respond, coordinate services, and meet applicable legal and recordkeeping needs. No method of online transmission or storage is completely secure.</p>
+    <h3>Your choices and privacy requests</h3><p>You may request access to, correction of, or deletion of information you submitted, or ask about how your information is handled. Applicable rights depend on your location and the circumstances of your request. We may need to verify your identity. To contact us, write to SIP Matcha Café, 470 Douglas Rd E, Oldsmar, FL 34677, or send a message through our official <a href="https://www.instagram.com/sipmatchacafe/" rel="noopener noreferrer">Instagram account</a>. Please do not send sensitive documents via social media.</p>
+    <h3>Children and changes</h3><p>This website is intended for a general audience and is not directed to children under 13. Children under 13 should not submit personal information through our inquiry form. If you believe a child has provided information, please contact us. We may update this notice as our practices change; the date above indicates the most recent update.</p>
+  </section>
+  <section class="sip-policy" id="terms" aria-labelledby="terms-heading">
+    <h2 id="terms-heading">Website Terms of Use</h2><p>Last updated: December 22, 2026.</p>
+    <p>This website provides general information about SIP Matcha Café, its offerings and events. Menu items, ingredients, hours and services may change. Images are illustrative; actual presentation may vary. Please confirm current details directly with café staff.</p>
+    <p>An event inquiry is a request for information, not a booking, reservation, purchase or binding agreement. Any event arrangements are subject to separately agreed terms.</p>
+    <p>Do not misuse the website, interfere with its availability, submit false or unlawful information, or use content in a way that infringes the rights of others. Website content and branding may be protected by copyright or trademark law. Third-party materials remain subject to their respective owners' rights.</p>
+    <p>We aim to keep information accurate, but cannot guarantee that all information is current or that the site will always be available. External sites are operated by third parties. Nothing in these terms is intended to limit rights that cannot lawfully be limited. For questions, contact SIP Matcha Café at 470 Douglas Rd E, Oldsmar, FL 34677.</p>
+  </section>
+  <section class="sip-policy" id="accessibility" aria-labelledby="access-heading">
+    <h2 id="access-heading">Accessibility</h2><p>We want visitors to be able to use the website and access information about the café. If you experience difficulty accessing a page, menu or inquiry form, please tell us what you need through our <a href="https://www.instagram.com/sipmatchacafe/" rel="noopener noreferrer">Instagram account</a> or in person at 470 Douglas Rd E, Oldsmar, FL 34677. We welcome feedback and will work to provide the information in an accessible format.</p>
+  </section>
+  </main>
   <footer class="footer">
     <div class="footer-top">
       <div><h3>SIP</h3><p>Small batch matcha. Sourced from Japan.</p></div>
@@ -203,9 +232,99 @@
         <a href="https://www.tiktok.com/@sipmatchacafe" target="_blank" rel="noopener noreferrer">TikTok</a>
       </div>
     </div>
-    <div class="footer-bottom">© 2026 SIP Matcha Café</div>
+    <div class="footer-bottom">© 2026 SIP Matcha Café
+      <nav class="sip-legal-links" aria-label="Legal and privacy"><a href="#privacy">Privacy Policy</a><a href="#terms">Terms of Use</a><a href="#accessibility">Accessibility</a><button type="button" id="cookie-settings">Cookie settings</button></nav>
+    </div>
   </footer>
 
-  <script src="script.js"></script>
+  <section class="sip-cookie" id="cookie-banner" aria-labelledby="cookie-heading" hidden>
+    <h2 id="cookie-heading">Your privacy choices</h2>
+    <p>We use optional Google Analytics cookies to understand website visits. You can accept analytics or decline them. Your choice will not affect access to the site. <a href="#privacy" id="cookie-privacy-link">Privacy Policy</a></p>
+    <div class="sip-cookie-actions"><button type="button" id="reject-analytics">Reject analytics</button><button type="button" id="accept-analytics">Accept analytics</button></div>
+  </section>
+  <script>
+  (() => {
+    'use strict';
+    const id = 'G-SSN05K3PQ7';
+    const key = 'sip-analytics-preference-v1';
+    const banner = document.getElementById('cookie-banner');
+    const settings = document.getElementById('cookie-settings');
+    const accept = document.getElementById('accept-analytics');
+    const reject = document.getElementById('reject-analytics');
+    const gpc = navigator.globalPrivacyControl === true;
+    let loaded = false;
+    let fromSettings = false;
+    window['ga-disable-' + id] = true;
+    const consentState = value => ({analytics_storage:value,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+    function enableAnalytics() {
+      if (loaded || gpc) return;
+      loaded = true;
+      window['ga-disable-' + id] = false;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){window.dataLayer.push(arguments);};
+      gtag('consent','default',consentState('denied'));
+      gtag('consent','update',consentState('granted'));
+      gtag('js',new Date());
+      gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false});
+      const script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+      document.head.appendChild(script);
+    }
+    function clearAnalyticsCookies() {
+      document.cookie.split(';').map(c=>c.split('=')[0].trim()).filter(n=>/^_ga(?:_|$)|^_gid$|^_gat/.test(n)).forEach(n=>{
+        for (const domain of ['', location.hostname, '.sipmatchacafe.com']) {
+          document.cookie=n+'=; Max-Age=0; path=/; SameSite=Lax'+(domain?'; domain='+domain:'');
+        }
+      });
+    }
+    function remember(value) {
+      try { localStorage.setItem(key,JSON.stringify({value,expires:Date.now()+180*86400000})); } catch(e) {}
+    }
+    function choose(value) {
+      if (gpc) value='denied';
+      remember(value);
+      banner.hidden=true;
+      if (value==='granted') enableAnalytics();
+      else {
+        window['ga-disable-' + id]=true;
+        clearAnalyticsCookies();
+        if (loaded) {location.reload();return;}
+      }
+      if(fromSettings) settings.focus();
+    }
+    let choice=null;
+    try {const saved=JSON.parse(localStorage.getItem(key));if(saved && saved.expires>Date.now()) choice=saved.value;}catch(e){}
+    if(gpc){remember('denied');clearAnalyticsCookies();}
+    else if(choice==='granted') enableAnalytics();
+    else if(choice!=='denied') {clearAnalyticsCookies();banner.hidden=false;}
+    else clearAnalyticsCookies();
+    accept.addEventListener('click',()=>choose('granted'));
+    reject.addEventListener('click',()=>choose('denied'));
+    settings.addEventListener('click',()=>{
+      fromSettings=true;banner.hidden=false;accept.disabled=gpc;
+      document.getElementById('cookie-heading').textContent=gpc?'Analytics disabled by your browser privacy signal':'Your privacy choices';
+      reject.focus();
+    });
+    document.getElementById('cookie-privacy-link').addEventListener('click',()=>{banner.hidden=true;});
+    const nav = document.querySelector('.nav-links');
+    const toggle = document.querySelector('.menu-toggle');
+    function setMenu(open){nav.classList.toggle('active',open);toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    toggle.addEventListener('click',()=>setMenu(!nav.classList.contains('active')));
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('active')){setMenu(false);toggle.focus();}});
+    window.addEventListener('scroll',()=>{document.querySelector('.nav').style.boxShadow=window.scrollY>50?'0 8px 25px rgba(0,0,0,0.06)':'none';},{passive:true});
+    const tabs=Array.from(document.querySelectorAll('.menu-tab'));
+    function selectTab(index,focus=false){tabs.forEach((tab,i)=>{const active=i===index;tab.classList.toggle('active',active);tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;const panel=document.getElementById(tab.dataset.target);panel.hidden=!active;panel.classList.toggle('active',active);panel.tabIndex=active?0:-1;});if(focus) tabs[index].focus();}
+    selectTab(0);
+    tabs.forEach((tab,i)=>{tab.addEventListener('click',()=>selectTab(i));tab.addEventListener('keydown',e=>{const target={ArrowLeft:(i+tabs.length-1)%tabs.length,ArrowRight:(i+1)%tabs.length,Home:0,End:tabs.length-1}[e.key];if(target!==undefined){e.preventDefault();selectTab(target,true);}});});
+    const form=document.getElementById('eventForm');
+    form.addEventListener('submit',async e=>{
+      e.preventDefault();const submit=form.querySelector('button[type=submit]');if(submit.disabled)return;
+      const status=document.getElementById('event-status');submit.disabled=true;status.textContent='Sending your inquiry…';
+      try {const response=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()});if(!response.ok)throw new Error('Submission failed');status.textContent='Thank you! Your inquiry was submitted.';form.reset();}catch(e){status.textContent='We could not confirm your inquiry was sent. Please try again or contact us on Instagram.';}finally{submit.disabled=false;}
+    });
+  })();
+  </script>
 </body>
 </html>
